@@ -1,0 +1,238 @@
+{
+  "stations": [
+    {
+      "id": 1,
+      "name": "Bylgjan",
+      "category": "popular",
+      "frequency": 98.9,
+      "isRealFm": true,
+      "tags": ["pop", "rock", "news", "mainstream"],
+      "stream_url": "https://ice-11.spilarinn.is/zbylgjan"
+    },
+    {
+      "id": 2,
+      "name": "Rás 1",
+      "category": "popular",
+      "frequency": 93.5,
+      "isRealFm": true,
+      "tags": ["public", "news", "culture", "talk"],
+      "stream_url": "https://ice-11.spilarinn.is/truv1"
+    },
+    {
+      "id": 3,
+      "name": "Rás 2",
+      "category": "popular",
+      "frequency": 90.1,
+      "isRealFm": true,
+      "tags": ["public", "pop", "rock", "icelandic"],
+      "stream_url": "https://ice-11.spilarinn.is/truv2"
+    },
+    {
+      "id": 4,
+      "name": "FM 957",
+      "category": "popular",
+      "frequency": 95.7,
+      "isRealFm": true,
+      "tags": ["pop", "hits", "hip-hop"],
+      "stream_url": "https://ice-11.spilarinn.is/zfm957"
+    },
+    {
+      "id": 5,
+      "name": "K100",
+      "category": "popular",
+      "frequency": 100.5,
+      "isRealFm": true,
+      "tags": ["pop", "hits", "entertainment"],
+      "stream_url": "https://ice-11.spilarinn.is/kaninnmobile"
+    },
+    {
+      "id": 6,
+      "name": "X-ið",
+      "category": "popular",
+      "frequency": 97.7,
+      "isRealFm": true,
+      "tags": ["rock", "alternative", "metal"],
+      "stream_url": "https://ice-11.spilarinn.is/zx977"
+    },
+    {
+      "id": 7,
+      "name": "Léttbylgjan",
+      "category": "popular",
+      "frequency": 96.5,
+      "isRealFm": true,
+      "tags": ["soft pop", "easy listening"],
+      "stream_url": "https://ice-11.spilarinn.is/zlettbylgjan"
+    },
+    {
+      "id": 8,
+      "name": "Gullbylgjan",
+      "category": "bylgjan",
+      "frequency": 90.9,
+      "isRealFm": true,
+      "tags": ["oldies", "classics"],
+      "stream_url": "https://ice-11.spilarinn.is/zgullbylgjan"
+    },
+    {
+      "id": 9,
+      "name": "80s Bylgjan",
+      "category": "bylgjan",
+      "frequency": 108.9,
+      "isRealFm": false,
+      "tags": ["80s", "oldies", "pop"],
+      "stream_url": "https://ice-11.spilarinn.is/z80s"
+    },
+    {
+      "id": 10,
+      "name": "Íslenska Bylgjan",
+      "category": "bylgjan",
+      "frequency": 113.9,
+      "isRealFm": false,
+      "tags": ["icelandic", "local music"],
+      "stream_url": "https://ice-11.spilarinn.is/zislenskabylgjan"
+    },
+    {
+      "id": 11,
+      "name": "Country Bylgjan",
+      "category": "bylgjan",
+      "frequency": 103.9,
+      "isRealFm": true,
+      "tags": ["country"],
+      "stream_url": "https://ice-11.spilarinn.is/zfmextra"
+    },
+    {
+      "id": 12,
+      "name": "FlashBack",
+      "category": "decades",
+      "frequency": 91.9,
+      "isRealFm": true,
+      "tags": ["dance", "club", "electronic"],
+      "stream_url": "https://ice-11.spilarinn.is/flashback"
+    },
+    {
+      "id": 13,
+      "name": "Retro",
+      "category": "decades",
+      "frequency": 89.5,
+      "isRealFm": true,
+      "tags": ["80s", "90s", "hits", "oldies"],
+      "stream_url": "https://ice-11.spilarinn.is/retromobile"
+    },
+    {
+      "id": 14,
+      "name": "60's FlashBack",
+      "category": "decades",
+      "frequency": 108.1,
+      "isRealFm": false,
+      "tags": ["60s", "oldies"],
+      "stream_url": "https://ice-11.spilarinn.is/60flashback"
+    },
+    {
+      "id": 15,
+      "name": "70's FlashBack",
+      "category": "decades",
+      "frequency": 108.2,
+      "isRealFm": false,
+      "tags": ["70s", "oldies", "disco", "classic rock"],
+      "stream_url": "https://ice-11.spilarinn.is/70flashback"
+    },
+    {
+      "id": 16,
+      "name": "80's FlashBack",
+      "category": "decades",
+      "frequency": 111.6,
+      "isRealFm": false,
+      "tags": ["80s", "oldies", "synthpop"],
+      "stream_url": "https://ice-11.spilarinn.is/80flashback"
+    },
+    {
+      "id": 17,
+      "name": "90's FlashBack",
+      "category": "decades",
+      "frequency": 108.3,
+      "isRealFm": false,
+      "tags": ["90s", "oldies", "eurodance", "pop"],
+      "stream_url": "https://ice-11.spilarinn.is/90flashback"
+    },
+    {
+      "id": 18,
+      "name": "Jóla FlashBack",
+      "category": "decades",
+      "frequency": 101.5,
+      "isRealFm": true,
+      "tags": ["christmas", "seasonal", "jól"],
+      "stream_url": "https://ice-11.spilarinn.is/jolaflashback"
+    },
+    {
+      "id": 19,
+      "name": "Rondó",
+      "category": "niche",
+      "frequency": 87.7,
+      "isRealFm": true,
+      "tags": ["classical", "jazz", "public"],
+      "stream_url": "https://ice-11.spilarinn.is/xrondo"
+    },
+    {
+      "id": 20,
+      "name": "Kiss FM",
+      "category": "niche",
+      "frequency": 104.5,
+      "isRealFm": true,
+      "tags": ["pop", "dance"],
+      "stream_url": "https://ice-11.spilarinn.is/kissfm"
+    },
+    {
+      "id": 21,
+      "name": "Kiss FM Xtra",
+      "category": "niche",
+      "frequency": 108.4,
+      "isRealFm": false,
+      "tags": ["dance", "club"],
+      "stream_url": "https://ice-11.spilarinn.is/fmxtra"
+    },
+    {
+      "id": 22,
+      "name": "Suðurland FM",
+      "category": "niche",
+      "frequency": 96.3,
+      "isRealFm": true,
+      "tags": ["regional", "south iceland", "pop"],
+      "stream_url": "https://ice-11.spilarinn.is/tsudurlandfm"
+    },
+    {
+      "id": 23,
+      "name": "Trölli",
+      "category": "niche",
+      "frequency": 103.7,
+      "isRealFm": true,
+      "tags": ["regional", "north iceland", "local"],
+      "stream_url": "https://hb.trolli.is/stream"
+    },
+    {
+      "id": 24,
+      "name": "Útvarp Saga",
+      "category": "talk",
+      "frequency": 99.4,
+      "isRealFm": true,
+      "tags": ["talk", "news", "debate"],
+      "stream_url": "https://ice-11.spilarinn.is/tsaga"
+    },
+    {
+      "id": 25,
+      "name": "Samstöðin",
+      "category": "talk",
+      "frequency": 89.1,
+      "isRealFm": true,
+      "tags": ["talk", "politics", "society"],
+      "stream_url": "https://ice-11.spilarinn.is/samstodin"
+    },
+    {
+      "id": 26,
+      "name": "Alþingi",
+      "category": "talk",
+      "frequency": 70.1,
+      "isRealFm": false,
+      "tags": ["talk", "parliament", "politics"],
+      "stream_url": "https://ice-11.spilarinn.is/xalthingi"
+    }
+  ]
+}

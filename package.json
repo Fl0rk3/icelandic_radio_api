@@ -1,0 +1,26 @@
+{
+  "name": "icelandic-radio-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "license": "AGPL-3.0-only",
+  "author": "Florian Ficek",
+  "scripts": {
+    "dev": "tsx watch app/server.ts",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "start": "node dist/server.js"
+  },
+  "keywords": [],
+  "type": "module",
+  "dependencies": {
+    "@music-metadata/icy": "^0.2.1",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
