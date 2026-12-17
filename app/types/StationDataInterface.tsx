@@ -5,5 +5,6 @@ export default interface StationData {
     frequency: number,
     isRealFm: boolean
     tags: string[],
-    stream_url: string
+    stream_url: string,
+    logo: string
 }

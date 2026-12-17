@@ -7,7 +7,8 @@
       "frequency": 98.9,
       "isRealFm": true,
       "tags": ["pop", "rock", "news", "mainstream"],
-      "stream_url": "https://ice-11.spilarinn.is/zbylgjan"
+      "stream_url": "https://ice-11.spilarinn.is/zbylgjan",
+      "logo": "bylgjan.png"
     },
     {
       "id": 2,
@@ -16,7 +17,8 @@
       "frequency": 93.5,
       "isRealFm": true,
       "tags": ["public", "news", "culture", "talk"],
-      "stream_url": "https://ice-11.spilarinn.is/truv1"
+      "stream_url": "https://ice-11.spilarinn.is/truv1",
+      "logo": "ras_1.png"
     },
     {
       "id": 3,
@@ -25,7 +27,8 @@
       "frequency": 90.1,
       "isRealFm": true,
       "tags": ["public", "pop", "rock", "icelandic"],
-      "stream_url": "https://ice-11.spilarinn.is/truv2"
+      "stream_url": "https://ice-11.spilarinn.is/truv2",
+      "logo": "ras_2.png"
     },
     {
       "id": 4,
@@ -34,7 +37,8 @@
       "frequency": 95.7,
       "isRealFm": true,
       "tags": ["pop", "hits", "hip-hop"],
-      "stream_url": "https://ice-11.spilarinn.is/zfm957"
+      "stream_url": "https://ice-11.spilarinn.is/zfm957",
+      "logo": "fm_957.png"
     },
     {
       "id": 5,
@@ -43,7 +47,8 @@
       "frequency": 100.5,
       "isRealFm": true,
       "tags": ["pop", "hits", "entertainment"],
-      "stream_url": "https://ice-11.spilarinn.is/kaninnmobile"
+      "stream_url": "https://ice-11.spilarinn.is/kaninnmobile",
+      "logo": "k100.png"
     },
     {
       "id": 6,
@@ -52,7 +57,8 @@
       "frequency": 97.7,
       "isRealFm": true,
       "tags": ["rock", "alternative", "metal"],
-      "stream_url": "https://ice-11.spilarinn.is/zx977"
+      "stream_url": "https://ice-11.spilarinn.is/zx977",
+      "logo": "x_id.png"
     },
     {
       "id": 7,
@@ -61,7 +67,8 @@
       "frequency": 96.5,
       "isRealFm": true,
       "tags": ["soft pop", "easy listening"],
-      "stream_url": "https://ice-11.spilarinn.is/zlettbylgjan"
+      "stream_url": "https://ice-11.spilarinn.is/zlettbylgjan",
+      "logo": "lettbylgjan.png"
     },
     {
       "id": 8,
@@ -70,7 +77,8 @@
       "frequency": 90.9,
       "isRealFm": true,
       "tags": ["oldies", "classics"],
-      "stream_url": "https://ice-11.spilarinn.is/zgullbylgjan"
+      "stream_url": "https://ice-11.spilarinn.is/zgullbylgjan",
+      "logo": "gullbylgjan.png"
     },
     {
       "id": 9,
@@ -79,7 +87,8 @@
       "frequency": 108.9,
       "isRealFm": false,
       "tags": ["80s", "oldies", "pop"],
-      "stream_url": "https://ice-11.spilarinn.is/z80s"
+      "stream_url": "https://ice-11.spilarinn.is/z80s",
+      "logo": "80s_bylgjan.png"
     },
     {
       "id": 10,
@@ -88,7 +97,8 @@
       "frequency": 113.9,
       "isRealFm": false,
       "tags": ["icelandic", "local music"],
-      "stream_url": "https://ice-11.spilarinn.is/zislenskabylgjan"
+      "stream_url": "https://ice-11.spilarinn.is/zislenskabylgjan",
+      "logo": "islenska_bylgjan.png"
     },
     {
       "id": 11,
@@ -97,7 +107,8 @@
       "frequency": 103.9,
       "isRealFm": true,
       "tags": ["country"],
-      "stream_url": "https://ice-11.spilarinn.is/zfmextra"
+      "stream_url": "https://ice-11.spilarinn.is/zfmextra",
+      "logo": "country_bylgjan.png"
     },
     {
       "id": 12,
@@ -106,7 +117,8 @@
       "frequency": 91.9,
       "isRealFm": true,
       "tags": ["dance", "club", "electronic"],
-      "stream_url": "https://ice-11.spilarinn.is/flashback"
+      "stream_url": "https://ice-11.spilarinn.is/flashback",
+      "logo": "flashback.png"
     },
     {
       "id": 13,
@@ -115,7 +127,8 @@
       "frequency": 89.5,
       "isRealFm": true,
       "tags": ["80s", "90s", "hits", "oldies"],
-      "stream_url": "https://ice-11.spilarinn.is/retromobile"
+      "stream_url": "https://ice-11.spilarinn.is/retromobile",
+      "logo": "retro.png"
     },
     {
       "id": 14,
@@ -124,7 +137,8 @@
       "frequency": 108.1,
       "isRealFm": false,
       "tags": ["60s", "oldies"],
-      "stream_url": "https://ice-11.spilarinn.is/60flashback"
+      "stream_url": "https://ice-11.spilarinn.is/60flashback",
+      "logo": "60s_flashback.png"
     },
     {
       "id": 15,
@@ -133,7 +147,8 @@
       "frequency": 108.2,
       "isRealFm": false,
       "tags": ["70s", "oldies", "disco", "classic rock"],
-      "stream_url": "https://ice-11.spilarinn.is/70flashback"
+      "stream_url": "https://ice-11.spilarinn.is/70flashback",
+      "logo": "70s_flashback.png"
     },
     {
       "id": 16,
@@ -142,7 +157,8 @@
       "frequency": 111.6,
       "isRealFm": false,
       "tags": ["80s", "oldies", "synthpop"],
-      "stream_url": "https://ice-11.spilarinn.is/80flashback"
+      "stream_url": "https://ice-11.spilarinn.is/80flashback",
+      "logo": "80s_flashback.png"
     },
     {
       "id": 17,
@@ -151,7 +167,8 @@
       "frequency": 108.3,
       "isRealFm": false,
       "tags": ["90s", "oldies", "eurodance", "pop"],
-      "stream_url": "https://ice-11.spilarinn.is/90flashback"
+      "stream_url": "https://ice-11.spilarinn.is/90flashback",
+      "logo": "90s_flashback.png"
     },
     {
       "id": 18,
@@ -160,7 +177,8 @@
       "frequency": 101.5,
       "isRealFm": true,
       "tags": ["christmas", "seasonal", "jól"],
-      "stream_url": "https://ice-11.spilarinn.is/jolaflashback"
+      "stream_url": "https://ice-11.spilarinn.is/jolaflashback",
+      "logo": "jola_flashback.png"
     },
     {
       "id": 19,
@@ -169,7 +187,8 @@
       "frequency": 87.7,
       "isRealFm": true,
       "tags": ["classical", "jazz", "public"],
-      "stream_url": "https://ice-11.spilarinn.is/xrondo"
+      "stream_url": "https://ice-11.spilarinn.is/xrondo",
+      "logo": "rondo.png"
     },
     {
       "id": 20,
@@ -178,7 +197,8 @@
       "frequency": 104.5,
       "isRealFm": true,
       "tags": ["pop", "dance"],
-      "stream_url": "https://ice-11.spilarinn.is/kissfm"
+      "stream_url": "https://ice-11.spilarinn.is/kissfm",
+      "logo": "kiss_fm.png"
     },
     {
       "id": 21,
@@ -187,7 +207,8 @@
       "frequency": 108.4,
       "isRealFm": false,
       "tags": ["dance", "club"],
-      "stream_url": "https://ice-11.spilarinn.is/fmxtra"
+      "stream_url": "https://ice-11.spilarinn.is/fmxtra",
+      "logo": "kiss_fm_xtra.png"
     },
     {
       "id": 22,
@@ -196,7 +217,8 @@
       "frequency": 96.3,
       "isRealFm": true,
       "tags": ["regional", "south iceland", "pop"],
-      "stream_url": "https://ice-11.spilarinn.is/tsudurlandfm"
+      "stream_url": "https://ice-11.spilarinn.is/tsudurlandfm",
+      "logo": "sudurland_fm.png"
     },
     {
       "id": 23,
@@ -205,7 +227,8 @@
       "frequency": 103.7,
       "isRealFm": true,
       "tags": ["regional", "north iceland", "local"],
-      "stream_url": "https://hb.trolli.is/stream"
+      "stream_url": "https://hb.trolli.is/stream",
+      "logo": "trolli.png"
     },
     {
       "id": 24,
@@ -214,7 +237,8 @@
       "frequency": 99.4,
       "isRealFm": true,
       "tags": ["talk", "news", "debate"],
-      "stream_url": "https://ice-11.spilarinn.is/tsaga"
+      "stream_url": "https://ice-11.spilarinn.is/tsaga",
+      "logo": "utvarp_saga.png"
     },
     {
       "id": 25,
@@ -223,7 +247,8 @@
       "frequency": 89.1,
       "isRealFm": true,
       "tags": ["talk", "politics", "society"],
-      "stream_url": "https://ice-11.spilarinn.is/samstodin"
+      "stream_url": "https://ice-11.spilarinn.is/samstodin",
+      "logo": "samstodin.png"
     },
     {
       "id": 26,
@@ -232,7 +257,8 @@
       "frequency": 70.1,
       "isRealFm": false,
       "tags": ["talk", "parliament", "politics"],
-      "stream_url": "https://ice-11.spilarinn.is/xalthingi"
+      "stream_url": "https://ice-11.spilarinn.is/xalthingi",
+      "logo": "althingi.png"
     }
   ]
 }
