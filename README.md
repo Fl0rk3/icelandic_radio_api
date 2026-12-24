@@ -6,9 +6,6 @@
 
 A small REST API that returns a catalog of Icelandic radio stations and the currently reported track metadata for those stations. The station catalog is stored locally; track metadata is read from the stations' ICY streams.
 
-The API is currently available at:
-[https://icelandic-radio-api.fly.dev/](https://icelandic-radio-api.fly.dev/).
-
 ## Requirements
 
 - Node.js (version 22 or newer recommended)
